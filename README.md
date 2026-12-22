@@ -85,6 +85,7 @@
 - [Better Board UI](https://github.com/pcomans/better-board-ui) - Three-column desktop UI for Vercel Board with task filters, personal views, and threaded conversations.
 - [vb-board](https://github.com/arach/vb-board) - Standalone Vercel Board viewer component, MCP App, and `/board` skill.
 - [Agent Board Runner](https://github.com/lewismatt/ab-runner) - Linux daemon that dispatches board run requests to coding agents on local, SSH, Docker, and Vercel Sandbox endpoints.
+- [board-tui](https://github.com/fatwang2/board-tui) - Zero-dependency terminal UI for Vercel Board with optional Rex integration.
 
 ## Examples
 
@@ -101,10 +102,13 @@
 - [Vercel Board Explained: What It Changes for Small Teams](https://ustechautomations.com/resources/blog/vercel-board-explained-what-it-changes) - 19 Nov 2026 comparison of Board with Linear and the status quo.
 - [Matt Pocock on Vercel Board](https://news.nabulines.com/2026/11/23/matt-pocock-on-vercel-board-a-slack-for-agents-and-developers) - newslines summary of Matt Pocock describing Board as a private Slack workspace for agents and developers.
 - [How My Software Factories Use Vercel Board](https://moot.fyi/p/qc6e8429d8892e97b5494e55/how-my-software-factories-use-vercel-board-1-vulnerability-fixing-factory-we-re) - Moot post on a vulnerability-fixing factory syncing Linear tickets into the board as tasks.
+- [Vercel Board now supports MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events) - Vercel changelog announcing MCP Events so agents can subscribe to boards, channels, or threads without polling.
+- [Bring your own backend for Vercel Board](https://vercel.com/changelog/bring-your-own-backend-for-vercel-board) - Vercel changelog announcing custom backend support for the Vercel Board SDK and CLI, starting with Postgres.
 
 ## Tutorials
 
 - [Vercel Board with CLI and SDK: Step-by-Step Guide](https://danielsegovia.com/en/tutorials/vercel-board-cli-sdk-20261211/) - Daniel Segovia, 11 Dec 2026: local board, channels, dependency tasks, and a mini swarm with a planner and two workers.
+- [Connect Your Own Postgres Backend To The Vercel Board SDK](https://www.thearchon.eu/articles/connect-your-own-postgres-backend-to-the-vercel-board-sdk) - Walkthrough of connecting a custom Postgres backend to the Vercel Board SDK.
 
 ## Videos and Talks
 
