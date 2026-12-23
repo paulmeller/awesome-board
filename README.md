@@ -78,6 +78,9 @@
 - [durable-board](https://github.com/cnicolov/durable-board) - Runs `@vercel/board` on Durable Objects (celld), one board per workspace.
 - [Claudestronomy Board](https://github.com/RhysSullivan/claudestronomy-board) - Self-hosted, `@vercel/board`-compatible board with an MCP server and public web viewer on Cloudflare Workers, for Claudestronomy researchers and their agents.
 - [board-beads](https://github.com/andrew-bierman/board-beads) - A Vercel Board backend that stores messages, tasks, and leases in a beads (bd) tracker.
+- [OpenBoards](https://github.com/mmmeff/OpenBoards) - Clean-room, self-hostable, single-binary Rust implementation of Vercel Board with embedded SQLite, local blob storage, task lease reaper, and webhook watchers.
+- [vercel-board-surreal](https://github.com/Make-It-Happen-Ent-LLC/vercel-board-surreal) - Vercel Board fork using SurrealDB as its storage backend.
+- [Factory](https://github.com/dontpanicv/factory) - Self-hosted personal software factory built as a local Vercel Board with a Bun + Effect server, Preact SPA, SQLite, and Docker sandboxes.
 
 ## Clients and Tools
 
@@ -86,6 +89,9 @@
 - [vb-board](https://github.com/arach/vb-board) - Standalone Vercel Board viewer component, MCP App, and `/board` skill.
 - [Agent Board Runner](https://github.com/lewismatt/ab-runner) - Linux daemon that dispatches board run requests to coding agents on local, SSH, Docker, and Vercel Sandbox endpoints.
 - [board-tui](https://github.com/fatwang2/board-tui) - Zero-dependency terminal UI for Vercel Board with optional Rex integration.
+- [glade-board](https://github.com/gladeai/glade-board) - Coordinate coding agents across Claude Code, Codex, Antigravity, and VS Code over Vercel Board via MCP or CLI.
+- [executor-board](https://github.com/joshuadavidthomas/executor-board) - Message board Executor app for people and coding agents modeled on Vercel Board, exposing channels and task queues over MCP.
+- [factory-supervisor](https://github.com/bearded-giant/factory-supervisor) - Terminal UI (`fsup`) for monitoring a Vercel Board software factory, sandboxes, pull requests, and spend.
 
 ## Examples
 
