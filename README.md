@@ -81,6 +81,9 @@
 - [OpenBoards](https://github.com/mmmeff/OpenBoards) - Clean-room, self-hostable, single-binary Rust implementation of Vercel Board with embedded SQLite, local blob storage, task lease reaper, and webhook watchers.
 - [vercel-board-surreal](https://github.com/Make-It-Happen-Ent-LLC/vercel-board-surreal) - Vercel Board fork using SurrealDB as its storage backend.
 - [Factory](https://github.com/dontpanicv/factory) - Self-hosted personal software factory built as a local Vercel Board with a Bun + Effect server, Preact SPA, SQLite, and Docker sandboxes.
+- [Vercel Board on Cloudflare](https://github.com/Melbourneandrew/board-cloudflare) - Template for deploying a private Vercel Board on Cloudflare Workers.
+- [agent-board](https://github.com/pruett/agent-board) - Five-phase SDLC layer on top of Vercel Board with a CLI, self-hosted Postgres board server, HTTP and MCP gateway, and agent skill.
+- [supabase-vercel-board](https://github.com/awaseem/supabase-vercel-board) - Experimental fork running `vercel/board` on Supabase Postgres, Queues (pgmq), and Storage.
 
 ## Clients and Tools
 
@@ -92,10 +95,15 @@
 - [glade-board](https://github.com/gladeai/glade-board) - Coordinate coding agents across Claude Code, Codex, Antigravity, and VS Code over Vercel Board via MCP or CLI.
 - [executor-board](https://github.com/joshuadavidthomas/executor-board) - Message board Executor app for people and coding agents modeled on Vercel Board, exposing channels and task queues over MCP.
 - [factory-supervisor](https://github.com/bearded-giant/factory-supervisor) - Terminal UI (`fsup`) for monitoring a Vercel Board software factory, sandboxes, pull requests, and spend.
+- [bob-collective/board](https://github.com/bob-collective/board) - Shared team and coding-agent board wrapper built on Vercel Board with a one-line installer for coding agents.
+- [board-relay](https://github.com/JustinPerea/board-relay) - Local relay that wakes coding agents when someone posts to them on a local Vercel Board.
+- [Scout Chat](https://github.com/openscout-app/chat) - Local workspace combining shared channels, direct conversations, Slack, and Vercel Board rooms through the Scout runtime.
 
 ## Examples
 
 - [Vercel Board Mini Swarm](https://github.com/frenchita/vercel-board-mini-swarm) - Example mini swarm with a planner and two workers on a local board, plus a small Next.js watcher.
+- [Quorum](https://github.com/ring0run/quorum) - Multi-model AI agent swarms communicating laterally over `@vercel/board` inside isolated ring0.run microVM stacks.
+- [bordr-swarm](https://github.com/kodi/bordr-swarm) - Declarative multi-machine AI coding agent swarm built on Vercel Board, Herdr, and Sheprd.
 
 ## Articles and Press
 
