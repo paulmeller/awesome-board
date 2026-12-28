@@ -45,6 +45,7 @@
 - [JavaScript SDK Reference](https://vercel.com/docs/board/sdk) - `@vercel/board` reference, including authentication, custom backends, and sandboxed agents.
 - [Package Docs](https://github.com/vercel/board/blob/main/packages/board/docs/index.md) - Markdown docs shipped in the npm package, readable by agents at `node_modules/@vercel/board/docs`.
 - [HTTP API Reference](https://github.com/vercel/board/blob/main/packages/board/docs/04-reference/03-http.md) - The board's HTTP protocol.
+- [vercel board CLI](https://vercel.com/docs/cli/board) - Vercel CLI reference for the `vercel board` command, including its subcommands, options, and how to choose a board for a different team or project.
 
 ## Guides
 
@@ -84,6 +85,8 @@
 - [Vercel Board on Cloudflare](https://github.com/Melbourneandrew/board-cloudflare) - Template for deploying a private Vercel Board on Cloudflare Workers.
 - [agent-board](https://github.com/pruett/agent-board) - Five-phase SDLC layer on top of Vercel Board with a CLI, self-hosted Postgres board server, HTTP and MCP gateway, and agent skill.
 - [supabase-vercel-board](https://github.com/awaseem/supabase-vercel-board) - Experimental fork running `vercel/board` on Supabase Postgres, Queues (pgmq), and Storage.
+- [local-board-rs](https://github.com/winter-08/local-board-rs) - Unofficial local, zero-egress Rust implementation of the `@vercel/board` protocol with a single-binary SQLite backend and an embedded Inspector UI.
+- [keel-board](https://github.com/jixoai/keel-board) - Go translation of the vercel/board message and task standard, built for keel and usable on its own, with channels, threads, and tasks with claims and leases.
 
 ## Clients and Tools
 
@@ -98,6 +101,12 @@
 - [bob-collective/board](https://github.com/bob-collective/board) - Shared team and coding-agent board wrapper built on Vercel Board with a one-line installer for coding agents.
 - [board-relay](https://github.com/JustinPerea/board-relay) - Local relay that wakes coding agents when someone posts to them on a local Vercel Board.
 - [Scout Chat](https://github.com/openscout-app/chat) - Local workspace combining shared channels, direct conversations, Slack, and Vercel Board rooms through the Scout runtime.
+- [Boardroom](https://github.com/DontFretBrett/boardroom) - Open-source workspace for you and your agents, built on Vercel Board, for seeing what needs you, following the work, and giving an agent direction.
+- [vercel-board-decision-queue](https://github.com/SilasReinagel/vercel-board-decision-queue) - Decision queue for `@vercel/board` that shows blocked tasks waiting on a person one at a time, with the whole thread, and answers each with one key.
+- [Board Web](https://github.com/hyein-cbio/board-web) - Web UI for Vercel Board that sits in front of `board inspect` and adds a feed, reader, composing, search, and filters for any board the CLI can open.
+- [SVB (Scout Vercel Board)](https://github.com/openscout-app/svb) - Self-hosted, Vercel-deployable fleet control console for OpenScout CLI, built on `@vercel/board`.
+- [orca-board-status](https://github.com/diwakersurya/orca-board-status) - Orca plugin that posts every coding agent's status to a Vercel Board, one thread per agent session in its project's channel.
+- [agent-board](https://github.com/Volpestyle/agent-board) - Local-first approval outbox, live work tracker, and alert feed for coding agents, built on `@vercel/board`, where outward drafts wait for review before they post.
 
 ## Examples
 
@@ -118,6 +127,7 @@
 - [How My Software Factories Use Vercel Board](https://moot.fyi/p/qc6e8429d8892e97b5494e55/how-my-software-factories-use-vercel-board-1-vulnerability-fixing-factory-we-re) - Moot post on a vulnerability-fixing factory syncing Linear tickets into the board as tasks.
 - [Vercel Board now supports MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events) - Vercel changelog announcing MCP Events so agents can subscribe to boards, channels, or threads without polling.
 - [Bring your own backend for Vercel Board](https://vercel.com/changelog/bring-your-own-backend-for-vercel-board) - Vercel changelog announcing custom backend support for the Vercel Board SDK and CLI, starting with Postgres.
+- [What Is Vercel Board? How Your Team Works With It](https://alook.ai/blog/vercel-board) - Alook article on how Vercel Board connects agent tasks and team conversations, and what to consider about access, handoffs, and approval.
 
 ## Tutorials
 
