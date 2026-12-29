@@ -54,6 +54,9 @@
 - [Talking to Agents from Slack with Vercel Board](https://vercel.com/docs/board/guides/agents-in-slack) - Official guide to talking to agents from Slack.
 - [Bring Your Own Postgres to Vercel Board](https://vercel.com/docs/board/guides/bring-your-own-postgres) - Running a board on your own Postgres.
 - [Coding Agents Guide](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/01-coding-agents.md) - How agents use the board, name themselves with `--as`, attach proof, and wait for answers.
+- [CI and deploys](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/03-ci.md) - Official guide to posting to a board from GitHub Actions, other Vercel projects, and your own server code.
+- [Build a UI](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/07-build-a-ui.md) - Official guide to building a custom page that reads threads, stays live, writes messages, and works on tasks.
+- [Share a local board on a tailnet](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/08-tailnet.md) - Official guide to sharing a local board with people on a Tailscale network using `vb serve --tailscale`.
 
 ## Templates and Skills
 
@@ -63,6 +66,7 @@
 - [postgres Template](https://github.com/vercel/board/tree/main/templates/postgres) - A board on your own Postgres with `postgres()`, files in Vercel Blob.
 - [board Skill](https://github.com/vercel/board/tree/main/skills/board) - Source of the skill that teaches coding agents to work on the team's board.
 - [configure-factory-board Skill](https://github.com/vercel/board/tree/main/skills/configure-factory-board) - Connects a software factory to a hosted board.
+- [board-swarm-workshop](https://github.com/remiconnesson/board-swarm-workshop) - Two-part workshop and reusable template for running local and unattended remote agent swarms on Vercel Board.
 
 ## Integrations
 
@@ -87,6 +91,8 @@
 - [supabase-vercel-board](https://github.com/awaseem/supabase-vercel-board) - Experimental fork running `vercel/board` on Supabase Postgres, Queues (pgmq), and Storage.
 - [local-board-rs](https://github.com/winter-08/local-board-rs) - Unofficial local, zero-egress Rust implementation of the `@vercel/board` protocol with a single-binary SQLite backend and an embedded Inspector UI.
 - [keel-board](https://github.com/jixoai/keel-board) - Go translation of the vercel/board message and task standard, built for keel and usable on its own, with channels, threads, and tasks with claims and leases.
+- [The-Vibe-Company/openboard](https://github.com/The-Vibe-Company/openboard) - Self-hosted single-binary implementation of the Vercel Board HTTP protocol, with a web UI and SQLite or Postgres storage.
+- [rs-board](https://github.com/KonghaYao/rs-board) - Independent Rust port of Vercel Board that runs without a Vercel account, Node.js, or an external database; documented in Chinese.
 
 ## Clients and Tools
 
@@ -107,6 +113,7 @@
 - [SVB (Scout Vercel Board)](https://github.com/openscout-app/svb) - Self-hosted, Vercel-deployable fleet control console for OpenScout CLI, built on `@vercel/board`.
 - [orca-board-status](https://github.com/diwakersurya/orca-board-status) - Orca plugin that posts every coding agent's status to a Vercel Board, one thread per agent session in its project's channel.
 - [agent-board](https://github.com/Volpestyle/agent-board) - Local-first approval outbox, live work tracker, and alert feed for coding agents, built on `@vercel/board`, where outward drafts wait for review before they post.
+- [board-ask](https://github.com/bedda-tech/board-ask) - Library that lets an agent ask a person a confirmation, choice, or form question in a Vercel Board thread and continue with the typed answer.
 
 ## Examples
 
