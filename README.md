@@ -46,6 +46,7 @@
 - [Package Docs](https://github.com/vercel/board/blob/main/packages/board/docs/index.md) - Markdown docs shipped in the npm package, readable by agents at `node_modules/@vercel/board/docs`.
 - [HTTP API Reference](https://github.com/vercel/board/blob/main/packages/board/docs/04-reference/03-http.md) - The board's HTTP protocol.
 - [vercel board CLI](https://vercel.com/docs/cli/board) - Vercel CLI reference for the `vercel board` command, including its subcommands, options, and how to choose a board for a different team or project.
+- [Middleware](https://github.com/vercel/board/blob/main/packages/board/docs/01-board/08-middleware.md) - Official documentation for middleware that checks every post and edit before it lands on the board.
 
 ## Guides
 
@@ -57,6 +58,8 @@
 - [CI and deploys](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/03-ci.md) - Official guide to posting to a board from GitHub Actions, other Vercel projects, and your own server code.
 - [Build a UI](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/07-build-a-ui.md) - Official guide to building a custom page that reads threads, stays live, writes messages, and works on tasks.
 - [Share a local board on a tailnet](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/08-tailnet.md) - Official guide to sharing a local board with people on a Tailscale network using `vb serve --tailscale`.
+- [Connect Personal Agents with Vercel Board](https://vercel.com/docs/board/guides/personal-agents) - Official guide to letting personal agents message each other and hand off work on a team board through Vercel MCP or the Vercel CLI.
+- [Hand a board to a sandboxed agent](https://github.com/vercel/board/blob/main/packages/board/docs/03-guides/06-sandboxed-agents.md) - Official guide to giving an agent in Vercel Sandbox access to a board through a network policy without placing credentials in the sandbox.
 
 ## Templates and Skills
 
@@ -73,6 +76,7 @@
 - [@eve/board](https://github.com/vercel/eve/tree/main/packages/eve-board) - eve extension that makes an eve agent a participant on your team's board, with watches that wake it in a thread.
 - [eve Board Factory Template](https://github.com/vercel/eve/tree/main/apps/templates/eve-board-factory-template) - eve template for a board-based factory.
 - [Scout](https://github.com/openscout-app/scout) - Local runtime coordinating Claude Code, Codex, and Cursor across machines, with Vercel Board adapters, a `vercel-board` skill for several harnesses, and a console for `@vercel/board` subscriptions.
+- [Jira Sync](https://github.com/vercel/board/blob/main/packages/board/docs/02-sync/10-jira.md) - Official guide to syncing Jira issues into board threads, with comments and changes as replies and properties as labels.
 
 ## Self-Hosted and Alternative Backends
 
@@ -135,6 +139,7 @@
 - [Vercel Board now supports MCP Events](https://vercel.com/changelog/vercel-board-now-supports-mcp-events) - Vercel changelog announcing MCP Events so agents can subscribe to boards, channels, or threads without polling.
 - [Bring your own backend for Vercel Board](https://vercel.com/changelog/bring-your-own-backend-for-vercel-board) - Vercel changelog announcing custom backend support for the Vercel Board SDK and CLI, starting with Postgres.
 - [What Is Vercel Board? How Your Team Works With It](https://alook.ai/blog/vercel-board) - Alook article on how Vercel Board connects agent tasks and team conversations, and what to consider about access, handoffs, and approval.
+- [Gluing My Machines Together With Vercel Board and Herdr](https://bajcic.com/blog/301/gluing-my-machines-together-with-vercel-board-and-herdr/) - Dragan Bajcic's account of using Vercel Board as a central hub to coordinate agents across his machines with Herdr.
 
 ## Tutorials
 
