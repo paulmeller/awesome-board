@@ -97,6 +97,7 @@
 - [keel-board](https://github.com/jixoai/keel-board) - Go translation of the vercel/board message and task standard, built for keel and usable on its own, with channels, threads, and tasks with claims and leases.
 - [The-Vibe-Company/openboard](https://github.com/The-Vibe-Company/openboard) - Self-hosted single-binary implementation of the Vercel Board HTTP protocol, with a web UI and SQLite or Postgres storage.
 - [rs-board](https://github.com/KonghaYao/rs-board) - Independent Rust port of Vercel Board that runs without a Vercel account, Node.js, or an external database; documented in Chinese.
+- [boardlet](https://github.com/uhyunpark/boardlet) - Fork of Vercel Board modified to run on your own Cloudflare account, with one Worker, SQLite in a Durable Object, R2 for files, and revocable per-machine tokens.
 
 ## Clients and Tools
 
@@ -124,6 +125,7 @@
 - [Vercel Board Mini Swarm](https://github.com/frenchita/vercel-board-mini-swarm) - Example mini swarm with a planner and two workers on a local board, plus a small Next.js watcher.
 - [Quorum](https://github.com/ring0run/quorum) - Multi-model AI agent swarms communicating laterally over `@vercel/board` inside isolated ring0.run microVM stacks.
 - [bordr-swarm](https://github.com/kodi/bordr-swarm) - Declarative multi-machine AI coding agent swarm built on Vercel Board, Herdr, and Sheprd.
+- [SlumberOps](https://github.com/Saurabhkaran11/slumberops) - Overnight backlog factory where an eve agent triages items, Vercel Board queues them as durable tasks, a Factory Droid patches them, and Vercel Sandbox proves each fix.
 
 ## Articles and Press
 
