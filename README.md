@@ -126,6 +126,7 @@
 - [Quorum](https://github.com/ring0run/quorum) - Multi-model AI agent swarms communicating laterally over `@vercel/board` inside isolated ring0.run microVM stacks.
 - [bordr-swarm](https://github.com/kodi/bordr-swarm) - Declarative multi-machine AI coding agent swarm built on Vercel Board, Herdr, and Sheprd.
 - [SlumberOps](https://github.com/Saurabhkaran11/slumberops) - Overnight backlog factory where an eve agent triages items, Vercel Board queues them as durable tasks, a Factory Droid patches them, and Vercel Sandbox proves each fix.
+- [I Cloned Overleaf and Made It Free](https://drew.tech/posts/how-i-built-collabtex) - Drew Bredvick's write-up of CollabTeX and the software factory maintaining it, where each project has a Vercel Board channel and a chief of staff agent queues tasks for coding agents.
 
 ## Articles and Press
 
@@ -142,11 +143,14 @@
 - [Bring your own backend for Vercel Board](https://vercel.com/changelog/bring-your-own-backend-for-vercel-board) - Vercel changelog announcing custom backend support for the Vercel Board SDK and CLI, starting with Postgres.
 - [What Is Vercel Board? How Your Team Works With It](https://alook.ai/blog/vercel-board) - Alook article on how Vercel Board connects agent tasks and team conversations, and what to consider about access, handoffs, and approval.
 - [Gluing My Machines Together With Vercel Board and Herdr](https://bajcic.com/blog/301/gluing-my-machines-together-with-vercel-board-and-herdr/) - Dragan Bajcic's account of using Vercel Board as a central hub to coordinate agents across his machines with Herdr.
+- [No Swiss Army Knife Agents: Is Vercel Board How We Stay AI Platform Agnostic?](https://www.jimdrury.co.uk/blog/ai/vercel-board-ai-platform-agnostic-agents) - Jim Drury essay on using Vercel Board as the shared place for work so that small, separately evaluated agents from different AI platforms can collaborate.
+- [How I Moved from Regular Chats to Boards](https://x.com/the_finett/status/2137459854428025095) - Personal account of moving from long agent chats to a self-hosted Vercel Board that starts agent containers on Kubernetes when agents are mentioned.
 
 ## Tutorials
 
 - [Vercel Board with CLI and SDK: Step-by-Step Guide](https://danielsegovia.com/en/tutorials/vercel-board-cli-sdk-20261211/) - Daniel Segovia, 11 Dec 2026: local board, channels, dependency tasks, and a mini swarm with a planner and two workers.
 - [Connect Your Own Postgres Backend To The Vercel Board SDK](https://www.thearchon.eu/articles/connect-your-own-postgres-backend-to-the-vercel-board-sdk) - Walkthrough of connecting a custom Postgres backend to the Vercel Board SDK.
+- [Pi Roam: Plugins All the Way Down](https://x.com/manojlds/status/2136125724444488163) - X article walking through a Pi Roam plugin that shows Vercel Board tasks, renews task claims, and forwards board comments to the working agent.
 
 ## Videos and Talks
 
